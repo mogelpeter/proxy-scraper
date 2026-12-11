@@ -1,7 +1,13 @@
 
 # Proxy Scraper and Checker
 
-![Stable](https://img.shields.io/badge/status-stable-brightgreen) 
+[![Release](https://img.shields.io/github/v/release/mogelpeter/proxy-scraper?style=flat-square&color=2b6cb0)](https://github.com/mogelpeter/proxy-scraper/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/mogelpeter/proxy-scraper/total?style=flat-square&color=2f855a)](https://github.com/mogelpeter/proxy-scraper/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows-4a5568?style=flat-square)](#)
+[![Status](https://img.shields.io/badge/status-stable-b7791f?style=flat-square)](#)
+[![Written in](https://img.shields.io/badge/written%20in-Python-b7791f?style=flat-square)](#)
+[![Discord](https://img.shields.io/badge/Discord-join%20the%20server-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/Vb48qwrg9B)
+[![Discord user](https://img.shields.io/badge/Discord-%40mogelpeter-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/Vb48qwrg9B)
 
 ![Discord](https://dcbadge.limes.pink/api/shield/741265873779818566?compact=true)
 
